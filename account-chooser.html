@@ -99,26 +99,41 @@
     h1 em{color:#4ade80;font-style:italic;font-weight:800;}
     .hero-sub{max-width:660px;margin:0 auto;color:rgba(255,255,255,.68);font-size:17px;line-height:1.65;}
     .wrap{max-width:1080px;margin:-64px auto 0;padding:0 24px 80px;position:relative;z-index:5;}
-    .chooser-shell{display:grid;grid-template-columns:.95fr 1.05fr;gap:0;background:#FFFFFF;border:1px solid rgba(228,228,231,.7);border-radius:24px;overflow:hidden;box-shadow:0 18px 50px rgba(15,23,42,.12);}
-    .question-panel{padding:28px;background:#FFFFFF;}
-    .result-panel{padding:28px;background:linear-gradient(180deg,#F0FDF4 0%,#FFFFFF 100%);border-left:1px solid rgba(187,247,208,.75);display:flex;flex-direction:column;gap:18px;}
-    .panel-label{font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.7px;color:#15803D;margin-bottom:8px;}
-    .question-panel h2,.result-panel h2,.section h2{font-size:25px;letter-spacing:-.5px;line-height:1.2;color:#09090B;margin-bottom:10px;}
-    .question-panel p,.result-panel p,.section p{font-size:14px;color:#3F3F46;line-height:1.7;}
-    .field{margin-top:22px;border:0;padding:0;min-inline-size:0;}
-    .field legend{font-size:15px;font-weight:800;color:#09090B;margin-bottom:10px;}
-    .option-grid{display:grid;gap:9px;}
-    .option{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;border:1px solid transparent;border-radius:14px;padding:12px;background:#F7F7F8;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;}
-    .option:hover{border-color:rgba(22,163,74,.3);background:#F0FDF4;box-shadow:0 6px 18px rgba(15,23,42,.05);}
-    .option input{margin-top:3px;accent-color:#16A34A;}
-    .option strong{display:block;font-size:14px;color:#09090B;margin-bottom:3px;}
-    .option span{display:block;font-size:12px;color:#52525B;line-height:1.45;}
-    .chooser-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;}
+    .chooser-shell{max-width:640px;margin:0 auto 34px;background:#FFFFFF;border:1px solid rgba(228,228,231,.86);border-radius:24px;overflow:hidden;box-shadow:0 18px 50px rgba(15,23,42,.14);}
+    .card-progress{padding:22px 24px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .card-step-label{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.9px;color:#A1A1AA;}
+    .prog-dots{display:flex;gap:5px;align-items:center;}
+    .prog-dot{width:7px;height:7px;border-radius:50%;background:#E4E4E7;transition:background .2s,transform .2s;}
+    .prog-dot.active{background:#16A34A;transform:scale(1.35);}
+    .prog-dot.done{background:#BBF7D0;}
+    .prog-track{height:2px;background:#F0F0F2;border-radius:99px;margin:11px 24px 0;overflow:hidden;}
+    .prog-fill{height:100%;background:#16A34A;border-radius:99px;transition:width .3s;}
+    .q-head{padding:24px 28px 22px;border-bottom:1px solid #F0F0F2;background:#FFFFFF;}
+    .q-text{font-size:24px;font-weight:800;letter-spacing:-.55px;line-height:1.2;color:#09090B;margin-bottom:8px;}
+    .q-hint{font-size:14px;color:#52525B;line-height:1.6;}
+    .q-body{padding:20px 28px 28px;background:#F7F7F8;}
+    .opts{display:grid;gap:9px;}
+    .opt{display:grid;grid-template-columns:22px 42px 1fr;gap:12px;align-items:center;width:100%;padding:15px 16px;border:1.5px solid #E4E4E7;border-radius:14px;background:#FFFFFF;color:inherit;font-family:inherit;text-align:left;cursor:pointer;transition:border-color .14s,background .14s,box-shadow .14s,transform .14s;}
+    .opt:hover{border-color:#16A34A;background:#F0FDF4;transform:translateX(2px);}
+    .opt.sel{border-color:#16A34A;background:#F0FDF4;box-shadow:0 0 0 3px #BBF7D0;}
+    .opt-radio{width:20px;height:20px;border-radius:50%;border:2px solid #E4E4E7;display:grid;place-items:center;transition:border-color .14s;}
+    .opt:hover .opt-radio,.opt.sel .opt-radio{border-color:#16A34A;}
+    .opt.sel .opt-radio::after{content:"";width:8px;height:8px;border-radius:50%;background:#16A34A;}
+    .opt-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#FAFAFA;border:1px solid #F0F0F2;color:#15803D;font-size:13px;font-weight:900;}
+    .opt-label{font-size:15px;font-weight:800;color:#09090B;line-height:1.3;}
+    .opt-desc{font-size:13px;color:#71717A;line-height:1.45;margin-top:3px;}
+    .chooser-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
     .btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 16px;border-radius:10px;border:1px solid #16A34A;font-size:14px;font-weight:800;text-decoration:none;cursor:pointer;}
     .btn-primary{background:#16A34A;color:#FFFFFF;}
     .btn-primary:hover{background:#15803D;border-color:#15803D;}
+    .btn-primary:disabled{background:#E4E4E7;border-color:#E4E4E7;color:#A1A1AA;cursor:not-allowed;}
     .btn-secondary{background:#FFFFFF;color:#15803D;}
     .btn-secondary:hover{background:#F0FDF4;}
+    .result-head{padding:26px 28px;background:#FFFFFF;border-bottom:1px solid #F0F0F2;}
+    .result-kicker{font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.8px;color:#15803D;margin-bottom:8px;}
+    .result-title{font-size:26px;font-weight:800;letter-spacing:-.6px;line-height:1.18;color:#09090B;margin-bottom:10px;}
+    .result-summary{font-size:14px;color:#3F3F46;line-height:1.7;}
+    .result-body{padding:22px 28px 28px;background:linear-gradient(180deg,#F0FDF4 0%,#FFFFFF 100%);}
     .result-card{background:#FFFFFF;border:1px solid rgba(187,247,208,.85);border-radius:18px;padding:20px;box-shadow:0 10px 28px rgba(22,163,74,.08);}
     .result-card h3{font-size:22px;letter-spacing:-.45px;line-height:1.2;color:#09090B;margin-bottom:8px;}
     .result-card p{margin-bottom:14px;}
@@ -140,8 +155,8 @@
     .note strong{display:block;color:#7C2D12;margin-bottom:4px;}
     .source-list{margin-top:16px;padding-left:20px;color:#3F3F46;font-size:14px;line-height:1.7;}
     .source-list a{color:#15803D;font-weight:700;}
-    @media(max-width:860px){.chooser-shell{grid-template-columns:1fr;}.result-panel{border-left:0;border-top:1px solid rgba(187,247,208,.75);}.compare-grid,.related-grid{grid-template-columns:1fr 1fr;}}
-    @media(max-width:640px){.hero{padding:58px 18px 104px;}.wrap{padding:0 18px 64px;}.question-panel,.result-panel,.section{padding:20px;}.compare-grid,.related-grid{grid-template-columns:1fr;}h1{font-size:30px;}}
+    @media(max-width:860px){.compare-grid,.related-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:640px){.hero{padding:58px 18px 104px;}.wrap{padding:0 18px 64px;}.q-head,.q-body,.result-head,.result-body,.section{padding-left:20px;padding-right:20px;}.opt{grid-template-columns:22px 1fr;}.opt-icon{display:none;}.compare-grid,.related-grid{grid-template-columns:1fr;}h1{font-size:30px;}}
   </style>
 </head>
 <body>
@@ -159,68 +174,14 @@
   </section>
 
   <div class="wrap">
-    <section class="chooser-shell" aria-label="Money Account Chooser">
-      <form class="question-panel" id="account-form">
-        <div class="panel-label">4 question chooser</div>
-        <h2>Find the account topic to research next</h2>
-        <p>This tool does not recommend a product. It helps you choose the right beginner topic before comparing banks, brokerages, apps, or funds.</p>
-
-        <fieldset class="field">
-          <legend>1. Which country rules matter most?</legend>
-          <div class="option-grid">
-            <label class="option"><input type="radio" name="country" value="us" checked /><span><strong>United States</strong><span>Roth Individual Retirement Account, 401(k), savings, and taxable account topics.</span></span></label>
-            <label class="option"><input type="radio" name="country" value="canada" /><span><strong>Canada</strong><span>Tax-Free Savings Account, Registered Retirement Savings Plan, savings, and taxable account topics.</span></span></label>
-            <label class="option"><input type="radio" name="country" value="cross" /><span><strong>Both or unsure</strong><span>Cross-border or comparison research before choosing one account path.</span></span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="field">
-          <legend>2. What job does this money need to do?</legend>
-          <div class="option-grid">
-            <label class="option"><input type="radio" name="job" value="emergency" checked /><span><strong>Emergency or short-term cash</strong><span>Money needed soon, or money meant to protect against surprises.</span></span></label>
-            <label class="option"><input type="radio" name="job" value="retirement" /><span><strong>Retirement or long-term investing</strong><span>Money intended for a longer timeline, with account rules to understand.</span></span></label>
-            <label class="option"><input type="radio" name="job" value="flexible" /><span><strong>Flexible investing</strong><span>Money you may want access to before retirement age.</span></span></label>
-            <label class="option"><input type="radio" name="job" value="unsure" /><span><strong>I am not sure yet</strong><span>Start with the order of operations before choosing the account.</span></span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="field">
-          <legend>3. What foundation issue is most important?</legend>
-          <div class="option-grid">
-            <label class="option"><input type="radio" name="foundation" value="debt" /><span><strong>High-interest debt</strong><span>Credit card or other expensive debt may change the order.</span></span></label>
-            <label class="option"><input type="radio" name="foundation" value="emergency" checked /><span><strong>No starter emergency fund yet</strong><span>You may need a cash floor before investing decisions.</span></span></label>
-            <label class="option"><input type="radio" name="foundation" value="stable" /><span><strong>Basic foundation is stable</strong><span>You are ready to compare account rules and investing topics.</span></span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="field">
-          <legend>4. When might this money be needed?</legend>
-          <div class="option-grid">
-            <label class="option"><input type="radio" name="timeline" value="short" checked /><span><strong>Under 3 years</strong><span>Usually a cash-focused research path.</span></span></label>
-            <label class="option"><input type="radio" name="timeline" value="medium" /><span><strong>3 to 10 years</strong><span>Flexibility, risk, and account access matter more.</span></span></label>
-            <label class="option"><input type="radio" name="timeline" value="long" /><span><strong>10 years or longer</strong><span>Retirement and long-term investing account topics may fit the research path.</span></span></label>
-          </div>
-        </fieldset>
-
-        <div class="chooser-actions">
-          <button class="btn btn-primary" type="submit">Show my research path</button>
-          <button class="btn btn-secondary" type="reset">Reset</button>
+    <section class="chooser-shell" id="account-chooser" aria-label="Money Account Chooser">
+      <div id="account-app"></div>
+      <noscript>
+        <div class="q-head">
+          <div class="q-text">Money Account Chooser</div>
+          <div class="q-hint">Enable JavaScript to use the interactive account chooser.</div>
         </div>
-      </form>
-
-      <aside class="result-panel" aria-live="polite">
-        <div>
-          <div class="panel-label">Educational result</div>
-          <h2 id="result-title">Start with emergency cash research</h2>
-          <p id="result-summary">Because the default answers point to short-term money and no starter emergency fund, the safest research path is cash access before investing account comparisons.</p>
-        </div>
-        <div class="result-card">
-          <h3 id="result-heading">Research path</h3>
-          <div class="priority-list" id="priority-list"></div>
-          <div class="result-links" id="result-links"></div>
-        </div>
-        <div class="note"><strong>Educational information only:</strong> This tool provides general information and research paths. It is not personalized tax, legal, debt, credit, money, or investment guidance.</div>
-      </aside>
+      </noscript>
     </section>
 
     <section class="section" aria-labelledby="account-map-heading">
@@ -260,11 +221,57 @@
 </main>
 <footer><div class="footer-inner"><div class="footer-left"><a class="footer-logo" href="./"><img class="footer-logo-img" src="./assets/money-logo.svg" alt="MyMoneyAnswer" width="92" height="32" /></a><p class="footer-disc">For general educational information only. Results and examples are not guarantees.</p></div><div class="footer-links"><a href="./">Financial Plan Tool</a><a href="./tools.html">Tools</a><a href="./calculator.html">Investment Calculator</a><a href="./money-lessons.html">Money Lessons</a><a href="./directory.html">Videos</a><a href="./blog.html">Blog</a><a href="./about.html">About</a><a href="./contact.html">Contact</a><a href="./privacy-policy.html">Privacy</a><a href="./terms.html">Terms</a><a href="./disclaimer.html">Disclaimer</a><a href="./affiliate-disclosure.html">Affiliate Disclosure</a><a href="./editorial-policy.html">Editorial Policy</a></div></div></footer>
 <script>
-  const form = document.getElementById('account-form');
-  const resultTitle = document.getElementById('result-title');
-  const resultSummary = document.getElementById('result-summary');
-  const priorityList = document.getElementById('priority-list');
-  const resultLinks = document.getElementById('result-links');
+  const accountApp = document.getElementById('account-app');
+  let accountStep = 0;
+  let accountAnswers = {};
+
+  const accountQuestions = [
+    {
+      id: 'country',
+      step: 'Question 1 of 4',
+      text: 'Which country rules matter most?',
+      hint: 'Choose the account system you want the result to prioritize.',
+      options: [
+        ['US', 'United States', 'Roth Individual Retirement Account, 401(k), savings, and taxable account topics.', 'us'],
+        ['CA', 'Canada', 'Tax-Free Savings Account, Registered Retirement Savings Plan, savings, and taxable account topics.', 'canada'],
+        ['2', 'Both or unsure', 'Cross-border or comparison research before choosing one account path.', 'cross']
+      ]
+    },
+    {
+      id: 'job',
+      step: 'Question 2 of 4',
+      text: 'What job does this money need to do?',
+      hint: 'The purpose of the money matters more than the account name.',
+      options: [
+        ['01', 'Emergency or short-term cash', 'Money needed soon, or money meant to protect against surprises.', 'emergency'],
+        ['02', 'Retirement or long-term investing', 'Money intended for a longer timeline, with account rules to understand.', 'retirement'],
+        ['03', 'Flexible investing', 'Money you may want access to before retirement age.', 'flexible'],
+        ['?', 'I am not sure yet', 'Start with the order of operations before choosing the account.', 'unsure']
+      ]
+    },
+    {
+      id: 'foundation',
+      step: 'Question 3 of 4',
+      text: 'What foundation issue is most important?',
+      hint: 'Debt and emergency savings can change the account research path.',
+      options: [
+        ['APR', 'High-interest debt', 'Credit card or other expensive debt may change the order.', 'debt'],
+        ['EF', 'No starter emergency fund yet', 'You may need a cash floor before investing decisions.', 'emergency'],
+        ['OK', 'Basic foundation is stable', 'You are ready to compare account rules and investing topics.', 'stable']
+      ]
+    },
+    {
+      id: 'timeline',
+      step: 'Question 4 of 4',
+      text: 'When might this money be needed?',
+      hint: 'The shorter the timeline, the more access and stability usually matter.',
+      options: [
+        ['0-3', 'Under 3 years', 'Usually a cash-focused research path.', 'short'],
+        ['3-10', '3 to 10 years', 'Flexibility, risk, and account access matter more.', 'medium'],
+        ['10+', '10 years or longer', 'Retirement and long-term investing account topics may fit the research path.', 'long']
+      ]
+    }
+  ];
 
   const linkData = {
     emergency: [
@@ -299,15 +306,27 @@
     ]
   };
 
-  function getValue(name) {
-    return new FormData(form).get(name);
+  function completedCount(isResult = false) {
+    return isResult ? accountQuestions.length : accountQuestions.filter(q => accountAnswers[q.id]).length;
   }
 
-  function renderResult() {
-    const country = getValue('country');
-    const job = getValue('job');
-    const foundation = getValue('foundation');
-    const timeline = getValue('timeline');
+  function progressDots(isResult = false) {
+    const done = completedCount(isResult);
+    return accountQuestions.map((_, index) => {
+      const cls = index < done ? 'done' : (!isResult && index === done ? 'active' : '');
+      return `<span class="prog-dot ${cls}" aria-hidden="true"></span>`;
+    }).join('');
+  }
+
+  function progressPercent(isResult = false) {
+    return isResult ? 100 : completedCount(false) * 25;
+  }
+
+  function getResultData() {
+    const country = accountAnswers.country;
+    const job = accountAnswers.job;
+    const foundation = accountAnswers.foundation;
+    const timeline = accountAnswers.timeline;
     let title = 'Research account rules before choosing a product';
     let summary = 'Your answers point toward learning the account rules first, then comparing platforms or investments.';
     let steps = [];
@@ -364,23 +383,104 @@
       links = linkData.flexible;
     }
 
-    resultTitle.textContent = title;
-    resultSummary.textContent = summary;
-    priorityList.innerHTML = steps.map((step, index) => `<div class="priority-item"><b>${index + 1}</b><span><strong>${step[0]}</strong><span>${step[1]}</span></span></div>`).join('');
-    resultLinks.innerHTML = links.map((item) => `<a class="pill-link" href="${item[1]}">${item[0]}</a>`).join('');
+    return { title, summary, steps, links };
   }
 
-  form.addEventListener('submit', function(event) {
-    event.preventDefault();
-    renderResult();
-  });
+  function renderQuestion() {
+    const question = accountQuestions[accountStep];
+    const selected = accountAnswers[question.id];
+    const isLast = accountStep === accountQuestions.length - 1;
+    accountApp.innerHTML = `
+      <div class="card-progress">
+        <span class="card-step-label">${question.step}</span>
+        <div class="prog-dots" aria-label="${completedCount(false)} of 4 questions answered">${progressDots(false)}</div>
+      </div>
+      <div class="prog-track"><div class="prog-fill" style="width:${progressPercent(false)}%"></div></div>
+      <div class="q-head">
+        <div class="q-text">${question.text}</div>
+        <div class="q-hint">${question.hint}</div>
+      </div>
+      <div class="q-body">
+        <div class="opts">
+          ${question.options.map(option => `
+            <button type="button" class="opt ${selected === option[3] ? 'sel' : ''}" aria-pressed="${selected === option[3] ? 'true' : 'false'}" onclick="chooseAccountAnswer('${question.id}','${option[3]}')">
+              <span class="opt-radio" aria-hidden="true"></span>
+              <span class="opt-icon" aria-hidden="true">${option[0]}</span>
+              <span>
+                <span class="opt-label">${option[1]}</span>
+                <span class="opt-desc">${option[2]}</span>
+              </span>
+            </button>
+          `).join('')}
+        </div>
+        <div class="chooser-actions">
+          <button type="button" class="btn btn-primary" onclick="goAccountNext()" ${selected ? '' : 'disabled'}>${isLast ? 'Show my research path' : 'Continue'}</button>
+          ${accountStep > 0 ? '<button type="button" class="btn btn-secondary" onclick="goAccountBack()">Back</button>' : ''}
+        </div>
+      </div>
+    `;
+  }
 
-  form.addEventListener('change', renderResult);
-  form.addEventListener('reset', function() {
-    setTimeout(renderResult, 0);
-  });
+  function renderResult() {
+    const result = getResultData();
+    accountApp.innerHTML = `
+      <div class="card-progress">
+        <span class="card-step-label">Your research path</span>
+        <div class="prog-dots" aria-label="4 of 4 questions answered">${progressDots(true)}</div>
+      </div>
+      <div class="prog-track"><div class="prog-fill" style="width:100%"></div></div>
+      <div class="result-head">
+        <div class="result-kicker">Educational result</div>
+        <div class="result-title">${result.title}</div>
+        <div class="result-summary">${result.summary}</div>
+      </div>
+      <div class="result-body">
+        <div class="result-card">
+          <h3>Research path</h3>
+          <div class="priority-list">
+            ${result.steps.map((step, index) => `<div class="priority-item"><b>${index + 1}</b><span><strong>${step[0]}</strong><span>${step[1]}</span></span></div>`).join('')}
+          </div>
+          <div class="result-links">
+            ${result.links.map(item => `<a class="pill-link" href="${item[1]}">${item[0]}</a>`).join('')}
+          </div>
+        </div>
+        <div class="note"><strong>Educational information only:</strong> This tool provides general information and research paths. It is not personalized tax, legal, debt, credit, money, or investment guidance.</div>
+        <div class="chooser-actions">
+          <button type="button" class="btn btn-primary" onclick="restartAccountChooser()">Start over</button>
+          <a class="btn btn-secondary" href="./tools.html">See all tools</a>
+        </div>
+      </div>
+    `;
+  }
 
-  renderResult();
+  function chooseAccountAnswer(questionId, value) {
+    accountAnswers[questionId] = value;
+    renderQuestion();
+  }
+
+  function goAccountNext() {
+    const question = accountQuestions[accountStep];
+    if (!accountAnswers[question.id]) return;
+    if (accountStep === accountQuestions.length - 1) {
+      renderResult();
+      return;
+    }
+    accountStep += 1;
+    renderQuestion();
+  }
+
+  function goAccountBack() {
+    if (accountStep > 0) accountStep -= 1;
+    renderQuestion();
+  }
+
+  function restartAccountChooser() {
+    accountStep = 0;
+    accountAnswers = {};
+    renderQuestion();
+  }
+
+  renderQuestion();
 </script>
 <script src="./site.js"></script>
 </body>
