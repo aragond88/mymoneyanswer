@@ -110,8 +110,57 @@
 
   window.toggleMenu = toggleMenu;
 
+  function navTargetForPath(path) {
+    if (path === '/' || path === '/index.html' || path === '/tools.html' ||
+        path === '/account-chooser.html' || path === '/budget-planner.html' ||
+        path === '/emergency-fund-calculator.html' || path === '/debt-payoff-calculator.html') {
+      return 'tool';
+    }
+
+    if (path === '/calculator.html') return 'calculator';
+    if (path === '/money-lessons.html') return 'lessons';
+    if (path === '/directory.html') return 'videos';
+    return 'blog';
+  }
+
+  function buildNavLink(item, className, activeKey) {
+    var activeClass = item.key === activeKey ? ' active' : '';
+    return '<a class="' + className + activeClass + '" href="' + item.href + '">' + item.label + '</a>';
+  }
+
+  function normalizeNavigation() {
+    var navItems = [
+      { key: 'tool', label: 'Tool', href: './index.html' },
+      { key: 'calculator', label: 'Investment Calculator', href: './calculator.html' },
+      { key: 'lessons', label: 'Money Lessons', href: './money-lessons.html' },
+      { key: 'videos', label: 'Videos', href: './directory.html' },
+      { key: 'blog', label: 'Blog', href: './blog.html' }
+    ];
+    var activeKey = navTargetForPath(currentPath());
+    var navCenter = document.querySelector('.nav-center');
+    var mobileMenu = document.getElementById('mobile-menu');
+    var badge = document.querySelector('.nav-badge');
+
+    if (navCenter) {
+      navCenter.innerHTML = navItems.map(function (item) {
+        return buildNavLink(item, 'nav-link', activeKey);
+      }).join('');
+    }
+
+    if (mobileMenu) {
+      mobileMenu.innerHTML = navItems.map(function (item) {
+        return buildNavLink(item, 'mob-link', activeKey);
+      }).join('');
+    }
+
+    if (badge) {
+      badge.textContent = 'Baby steps';
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     loadAhrefsAnalytics();
+    normalizeNavigation();
 
     var toolName = currentToolName();
     if (toolName) {

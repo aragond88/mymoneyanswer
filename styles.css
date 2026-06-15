@@ -640,3 +640,256 @@ body {
     min-height: 44px !important;
   }
 }
+
+/* UX organization pass
+   Buttons, clickable cards, and labels should each have their own visual grammar. */
+.nav-center {
+  gap: 6px;
+}
+
+.nav-link,
+.mob-link {
+  border-radius: 8px !important;
+}
+
+.nav-link.active {
+  background: #F0FDF4;
+  color: #14532D;
+}
+
+.nav-badge,
+.tag,
+.hero-kicker,
+.hero-announce,
+.console-eyebrow,
+.map-badge,
+.tool-tag,
+.lesson-tag,
+.path-eyebrow,
+.open-acct-badge,
+.step-tag,
+.ch-tag,
+.rc-type,
+.sec-label,
+.r-kicker {
+  min-height: 0 !important;
+  width: max-content;
+  border-radius: 4px !important;
+  padding: 3px 8px !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  letter-spacing: .08em !important;
+  text-transform: uppercase !important;
+  cursor: default !important;
+  box-shadow: none !important;
+}
+
+.nav-badge {
+  background: #F4F4F5;
+  border-color: #E4E4E7;
+  color: #3F3F46;
+  white-space: nowrap;
+}
+
+.hero-kicker,
+.hero-announce,
+.console-eyebrow {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.tag,
+.tool-tag,
+.lesson-tag {
+  background: #F4F4F5 !important;
+  border-color: #E4E4E7 !important;
+  color: #52525B !important;
+}
+
+.tag.us {
+  background: #EFF6FF !important;
+  border-color: #BFDBFE !important;
+  color: #1D4ED8 !important;
+}
+
+.tag.ca {
+  background: #FFF7ED !important;
+  border-color: #FED7AA !important;
+  color: #C2410C !important;
+}
+
+.tag.both {
+  background: #F5F3FF !important;
+  border-color: #DDD6FE !important;
+  color: #6D28D9 !important;
+}
+
+a.btn,
+button.btn,
+.btn-primary,
+.btn-secondary,
+.btn-cta,
+.btn-action,
+.btn-browse,
+.calc-btn,
+.print-btn,
+a.tool-button,
+button.tool-button,
+.console-button,
+.section-cta,
+.intro-link,
+.drawer-link {
+  min-height: 44px !important;
+  border-radius: 8px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+
+a.btn:hover,
+button.btn:hover,
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-cta:hover,
+.btn-action:hover,
+.btn-browse:hover,
+.calc-btn:hover,
+.print-btn:hover,
+a.tool-button:hover,
+button.tool-button:hover,
+.console-button:hover,
+.section-cta:hover,
+.intro-link:hover,
+.drawer-link:hover {
+  text-decoration: none !important;
+}
+
+.tool-button:not(a):not(button),
+.open-acct-cta,
+.rc-cta,
+.article-cta,
+.lesson-link,
+.library-summary-action,
+.decision-arrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 5px !important;
+  min-height: 0 !important;
+  margin-top: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  color: #15803D !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  box-shadow: none !important;
+}
+
+.tool-content .tool-button:not(a):not(button),
+.open-acct-card .open-acct-cta {
+  margin-top: auto !important;
+  padding-top: 12px !important;
+}
+
+.open-acct-card:hover .open-acct-cta,
+.res-card:hover .rc-cta {
+  background: transparent !important;
+  color: #166534 !important;
+}
+
+.tool-card,
+.lesson-card,
+.article-card,
+.related-card,
+.next-card,
+.open-acct-card,
+.res-card,
+.ch-card,
+.decision-link,
+.video-path-card,
+.path-step {
+  cursor: pointer;
+}
+
+.tool-card:focus-visible,
+.lesson-card:focus-visible,
+.article-card:focus-visible,
+.related-card:focus-visible,
+.next-card:focus-visible,
+.open-acct-card:focus-visible,
+.res-card:focus-visible,
+.ch-card:focus-visible,
+.decision-link:focus-visible,
+.video-path-card:focus-visible,
+.path-step:focus-visible {
+  outline: 3px solid rgba(22, 163, 74, 0.42) !important;
+  outline-offset: 3px !important;
+}
+
+.baby-steps-panel {
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  margin: 16px 0 0;
+  padding: 20px;
+}
+
+.baby-steps-kicker {
+  color: #15803D;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.baby-steps-panel h2 {
+  color: #09090B;
+  font-size: 20px;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.baby-steps-list {
+  counter-reset: baby-step;
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.baby-steps-list li {
+  align-items: start;
+  color: #3F3F46;
+  display: grid;
+  font-size: 13px;
+  gap: 10px;
+  grid-template-columns: 28px 1fr;
+  line-height: 1.55;
+}
+
+.baby-steps-list li::before {
+  align-items: center;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: 6px;
+  color: #15803D;
+  content: counter(baby-step);
+  counter-increment: baby-step;
+  display: inline-flex;
+  font-size: 12px;
+  font-weight: 900;
+  height: 28px;
+  justify-content: center;
+  width: 28px;
+}
+
+.tool-card:not(.featured) ul {
+  min-height: 0 !important;
+}
+
+.learning-links a.tool-button.secondary {
+  background: #FFFFFF !important;
+}
