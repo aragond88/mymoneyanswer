@@ -698,6 +698,46 @@ body {
   color: rgba(255, 255, 255, 0.78) !important;
 }
 
+.hero-kicker,
+.hero-announce,
+.console-eyebrow,
+.hero-proof span {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 0 !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  min-height: 0 !important;
+  padding: 4px 8px !important;
+}
+
+.hero-proof {
+  gap: 6px !important;
+}
+
+.hero-proof span {
+  color: rgba(255, 255, 255, 0.74) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.35 !important;
+}
+
+.map-badge,
+.tool-tag,
+.lesson-tag,
+.guided-path-kicker,
+.open-acct-badge,
+.step-tag,
+.ch-tag,
+.rc-type,
+.sec-label,
+.r-kicker,
+.tag {
+  border: 0 !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
 .tag,
 .tool-tag,
 .lesson-tag {
