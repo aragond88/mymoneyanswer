@@ -827,7 +827,7 @@ button.tool-button:hover,
   outline-offset: 3px !important;
 }
 
-.baby-steps-panel {
+.guided-path-panel {
   background: #FFFFFF;
   border: 1px solid #E4E4E7;
   border-radius: 8px;
@@ -835,7 +835,7 @@ button.tool-button:hover,
   padding: 20px;
 }
 
-.baby-steps-kicker {
+.guided-path-kicker {
   color: #15803D;
   font-size: 11px;
   font-weight: 800;
@@ -844,15 +844,15 @@ button.tool-button:hover,
   text-transform: uppercase;
 }
 
-.baby-steps-panel h2 {
+.guided-path-panel h2 {
   color: #09090B;
   font-size: 20px;
   line-height: 1.25;
   margin-bottom: 12px;
 }
 
-.baby-steps-list {
-  counter-reset: baby-step;
+.guided-path-list {
+  counter-reset: guided-step;
   display: grid;
   gap: 10px;
   list-style: none;
@@ -860,7 +860,7 @@ button.tool-button:hover,
   padding: 0;
 }
 
-.baby-steps-list li {
+.guided-path-list li {
   align-items: start;
   color: #3F3F46;
   display: grid;
@@ -870,14 +870,14 @@ button.tool-button:hover,
   line-height: 1.55;
 }
 
-.baby-steps-list li::before {
+.guided-path-list li::before {
   align-items: center;
   background: #F0FDF4;
   border: 1px solid #BBF7D0;
   border-radius: 6px;
   color: #15803D;
-  content: counter(baby-step);
-  counter-increment: baby-step;
+  content: counter(guided-step);
+  counter-increment: guided-step;
   display: inline-flex;
   font-size: 12px;
   font-weight: 900;

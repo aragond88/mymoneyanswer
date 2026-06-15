@@ -154,7 +154,7 @@
     }
 
     if (badge) {
-      badge.textContent = 'Baby steps';
+      badge.textContent = 'Free';
     }
   }
 
